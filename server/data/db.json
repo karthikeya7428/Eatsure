@@ -1,0 +1,219 @@
+{
+  "brands": [
+    {
+      "id": "behrouz",
+      "name": "Behrouz Biryani",
+      "cuisine": "Biryani, Mughlai",
+      "rating": 4.3,
+      "eta": 35,
+      "emoji": "🍛",
+      "color": "#7a1f3d",
+      "menu": [
+        {
+          "id": "b1",
+          "name": "Awadhi Murgh Biryani",
+          "price": 389,
+          "veg": false,
+          "desc": "Slow-cooked dum biryani with tender chicken"
+        },
+        {
+          "id": "b2",
+          "name": "Subz-e-Biryani",
+          "price": 329,
+          "veg": true,
+          "desc": "Seasonal vegetables, saffron rice"
+        },
+        {
+          "id": "b3",
+          "name": "Murgh Kebab Platter",
+          "price": 299,
+          "veg": false,
+          "desc": "Charred tandoor kebabs"
+        },
+        {
+          "id": "b4",
+          "name": "Boondi Raita",
+          "price": 69,
+          "veg": true,
+          "desc": "Cooling yoghurt side"
+        }
+      ]
+    },
+    {
+      "id": "faasos",
+      "name": "Faasos Wraps & Rolls",
+      "cuisine": "Wraps, Rolls",
+      "rating": 4.1,
+      "eta": 25,
+      "emoji": "🌯",
+      "color": "#d9591c",
+      "menu": [
+        {
+          "id": "f1",
+          "name": "Paneer Tikka Wrap",
+          "price": 179,
+          "veg": true,
+          "desc": "Smoky paneer, mint chutney"
+        },
+        {
+          "id": "f2",
+          "name": "Chicken Seekh Roll",
+          "price": 199,
+          "veg": false,
+          "desc": "Minced chicken seekh in laccha paratha"
+        },
+        {
+          "id": "f3",
+          "name": "Egg Double Roll",
+          "price": 149,
+          "veg": false,
+          "desc": "Two eggs, onions, spices"
+        },
+        {
+          "id": "f4",
+          "name": "Peri Peri Fries",
+          "price": 99,
+          "veg": true,
+          "desc": "Crisp fries, peri peri dust"
+        }
+      ]
+    },
+    {
+      "id": "oven",
+      "name": "Oven Story Pizza",
+      "cuisine": "Pizza, Italian",
+      "rating": 4.2,
+      "eta": 30,
+      "emoji": "🍕",
+      "color": "#b3261e",
+      "menu": [
+        {
+          "id": "o1",
+          "name": "Margherita",
+          "price": 219,
+          "veg": true,
+          "desc": "Mozzarella, basil, house sauce"
+        },
+        {
+          "id": "o2",
+          "name": "Peppy Paneer",
+          "price": 289,
+          "veg": true,
+          "desc": "Paneer, capsicum, red paprika"
+        },
+        {
+          "id": "o3",
+          "name": "Chicken Tikka Pizza",
+          "price": 329,
+          "veg": false,
+          "desc": "Tikka chicken, onion, jalapeño"
+        },
+        {
+          "id": "o4",
+          "name": "Garlic Bread",
+          "price": 129,
+          "veg": true,
+          "desc": "Butter garlic, herbs"
+        }
+      ]
+    },
+    {
+      "id": "sweet",
+      "name": "Sweet Truth",
+      "cuisine": "Desserts, Cakes",
+      "rating": 4.4,
+      "eta": 30,
+      "emoji": "🍰",
+      "color": "#6b3fa0",
+      "menu": [
+        {
+          "id": "s1",
+          "name": "Choco Lava Cake",
+          "price": 109,
+          "veg": true,
+          "desc": "Molten centre, warm"
+        },
+        {
+          "id": "s2",
+          "name": "Brownie Sizzler",
+          "price": 199,
+          "veg": true,
+          "desc": "Brownie, ice cream, fudge"
+        },
+        {
+          "id": "s3",
+          "name": "Rasmalai Tub",
+          "price": 149,
+          "veg": true,
+          "desc": "Soft chhena in saffron milk"
+        }
+      ]
+    },
+    {
+      "id": "bowl",
+      "name": "Bowl Company",
+      "cuisine": "Rice Bowls, Healthy",
+      "rating": 4,
+      "eta": 28,
+      "emoji": "🍚",
+      "color": "#2f6b4f",
+      "menu": [
+        {
+          "id": "w1",
+          "name": "Butter Chicken Rice Bowl",
+          "price": 249,
+          "veg": false,
+          "desc": "Makhani gravy over steamed rice"
+        },
+        {
+          "id": "w2",
+          "name": "Dal Makhani Bowl",
+          "price": 199,
+          "veg": true,
+          "desc": "Slow-simmered black dal"
+        },
+        {
+          "id": "w3",
+          "name": "Chole Rice Bowl",
+          "price": 179,
+          "veg": true,
+          "desc": "Punjabi chole, jeera rice"
+        }
+      ]
+    },
+    {
+      "id": "lunchbox",
+      "name": "LunchBox Thali",
+      "cuisine": "North Indian, Thali",
+      "rating": 4.1,
+      "eta": 32,
+      "emoji": "🍱",
+      "color": "#a8741a",
+      "menu": [
+        {
+          "id": "l1",
+          "name": "Veg Thali",
+          "price": 229,
+          "veg": true,
+          "desc": "Dal, 2 sabzi, rice, 3 rotis, sweet"
+        },
+        {
+          "id": "l2",
+          "name": "Chicken Thali",
+          "price": 289,
+          "veg": false,
+          "desc": "Chicken curry, dal, rice, 3 rotis"
+        },
+        {
+          "id": "l3",
+          "name": "Mini Meal Box",
+          "price": 169,
+          "veg": true,
+          "desc": "Dal, sabzi, rice, 2 rotis"
+        }
+      ]
+    }
+  ],
+  "users": [],
+  "orders": []
+}
